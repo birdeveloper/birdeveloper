@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [rememberSaveable vs remember in Jetpack Compose: Keeping State Across Configuration Changes](https://gorkemkara.net/remembersaveable-vs-remember-in-jetpack-compose-keeping-state-across-configurati)
-- [Advanced Android Compose Image View Implementation with Coil](https://gorkemkara.net/advanced-compose-image-view-implementation)
-- [Firebase Security Rules – 5 Bonus Security Template](https://gorkemkara.net/firebase-security-rules-5-bonus-security-templates)
-- [Migrating Your Android Project to Gradle Version Catalogs](https://gorkemkara.net/migrating-to-gradle-version-catalogs)
-- [Kotlin Destructuring Declarations: Simplifying Data Handling](https://gorkemkara.net/mastering-kotlin-destructuring)
+- [Android CLI plugin for Claude Code, Codex and Antigravity](https://gorkemkara.net/ai/android-cli-agent-plugins)
+- [SEO prompts for Claude Code (Search Console data)](https://gorkemkara.net/ai/seo-prompts)
+- [Search Console regex: find the questions people ask AI](https://gorkemkara.net/ai/search-console-long-questions)
+- [Screen transitions by name: Compose and SwiftUI prompts](https://gorkemkara.net/ai/screen-transitions)
+- [See how any Android app was built in 2 minutes (APK + jadx)](https://gorkemkara.net/ai/jadx)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
