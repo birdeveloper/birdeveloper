@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [One Search Console CSV + one Claude prompt: your SEO plan](https://gorkemkara.net/ai/search-console-csv-prompt)
+- [10 animation styles with Claude Code, zero video credits](https://gorkemkara.net/ai/animation-style-prompts)
 - [AI coding tools tier list 2026: Claude Code to Copilot](https://gorkemkara.net/ai/coding-agent-tier-list)
 - [@ConsistentCopyVisibility in Kotlin: Making Data Class copy() Respect a Private Constructor](https://gorkemkara.net/consistentcopyvisibility-in-kotlin-making-data-class-copy-respect-a-private-cons)
 - [Android CLI plugin for Claude Code, Codex and Antigravity](https://gorkemkara.net/ai/android-cli-agent-plugins)
-- [SEO prompts for Claude Code (Search Console data)](https://gorkemkara.net/ai/seo-prompts)
-- [Search Console regex: find the questions people ask AI](https://gorkemkara.net/ai/search-console-long-questions)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
