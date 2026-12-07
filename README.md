@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [One Search Console CSV + one Claude prompt: your SEO plan](https://gorkemkara.net/ai/search-console-csv-prompt)
-- [10 animation styles with Claude Code, zero video credits](https://gorkemkara.net/ai/animation-style-prompts)
-- [AI coding tools tier list 2026: Claude Code to Copilot](https://gorkemkara.net/ai/coding-agent-tier-list)
-- [@ConsistentCopyVisibility in Kotlin: Making Data Class copy() Respect a Private Constructor](https://gorkemkara.net/consistentcopyvisibility-in-kotlin-making-data-class-copy-respect-a-private-cons)
-- [Android CLI plugin for Claude Code, Codex and Antigravity](https://gorkemkara.net/ai/android-cli-agent-plugins)
+- [App Store review checklist: 9 checks before you submit](https://gorkemkara.net/ai/app-store-review-checklist)
+- [Same prompt, 4 renderers: Python, Remotion, Three.js, CSS](https://gorkemkara.net/ai/same-prompt-4-renderers)
+- [unslop: the Claude Code skill that fixes AI-looking UI](https://gorkemkara.net/ai/unslop-claude-code-skill)
+- [AI agent deleting failing tests? 4 ways to stop it](https://gorkemkara.net/ai/ai-agent-deletes-failing-tests)
+- [Vibe coded app security: 3 checks before you launch](https://gorkemkara.net/ai/vibe-coded-app-security-checks)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
