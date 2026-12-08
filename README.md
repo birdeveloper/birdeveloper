@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [App Store review checklist: 9 checks before you submit](https://gorkemkara.net/ai/app-store-review-checklist)
-- [Same prompt, 4 renderers: Python, Remotion, Three.js, CSS](https://gorkemkara.net/ai/same-prompt-4-renderers)
-- [unslop: the Claude Code skill that fixes AI-looking UI](https://gorkemkara.net/ai/unslop-claude-code-skill)
-- [AI agent deleting failing tests? 4 ways to stop it](https://gorkemkara.net/ai/ai-agent-deletes-failing-tests)
-- [Vibe coded app security: 3 checks before you launch](https://gorkemkara.net/ai/vibe-coded-app-security-checks)
+- [Android system image: what it is and how to pick one](https://gorkemkara.net/android-system-image-what-it-is-and-how-to-pick-one)
+- [AI content and SEO: what Google's guidance says](https://gorkemkara.net/ai/ai-content-seo-google-guidance)
+- [App store compliance checklist: 10 things before you ship](https://gorkemkara.net/ai/app-store-compliance-checklist)
+- [Pre-launch security check prompt: 20 checks for Claude Code](https://gorkemkara.net/ai/pre-launch-security-check-prompt)
+- [AI code security review: get a second agent's opinion](https://gorkemkara.net/ai/ai-code-security-second-opinion)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
