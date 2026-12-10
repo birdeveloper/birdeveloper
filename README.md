@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Speed up your Wi-Fi with one Claude Code prompt](https://gorkemkara.net/ai/speed-up-wifi-with-claude-code)
 - [How Shazam works: I rebuilt the core in 55 lines](https://gorkemkara.net/ai/how-shazam-works-build-your-own)
 - [Android system image: what it is and how to pick one](https://gorkemkara.net/android-system-image-what-it-is-and-how-to-pick-one)
 - [AI content and SEO: what Google's guidance says](https://gorkemkara.net/ai/ai-content-seo-google-guidance)
 - [App store compliance checklist: 10 things before you ship](https://gorkemkara.net/ai/app-store-compliance-checklist)
-- [Pre-launch security check prompt: 20 checks for Claude Code](https://gorkemkara.net/ai/pre-launch-security-check-prompt)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
