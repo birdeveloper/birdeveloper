@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [7 free AI courses in one week: hours, badges and links](https://gorkemkara.net/ai/free-ai-courses-one-week)
 - [Spec Kit setup: install it and run the nine commands](https://gorkemkara.net/ai/spec-kit-setup)
 - [wshobson/agents: install it in Claude Code + 5 plugins](https://gorkemkara.net/ai/claude-code-agents-plugins)
 - [Why so many developers use a Mac (it's the Unix)](https://gorkemkara.net/ai/why-developers-use-a-mac)
 - [Speed up your Wi-Fi with one Claude Code prompt](https://gorkemkara.net/ai/speed-up-wifi-with-claude-code)
-- [How Shazam works: I rebuilt the core in 55 lines](https://gorkemkara.net/ai/how-shazam-works-build-your-own)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
