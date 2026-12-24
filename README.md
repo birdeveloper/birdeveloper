@@ -40,11 +40,11 @@ All of them: [gorkemkara.net/ai](https://gorkemkara.net/ai)
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [How to install jadx and jadx-gui on macOS with Homebrew](https://gorkemkara.net/how-to-install-jadx-and-jadx-gui-on-macos-with-homebrew)
 - [App rejected by Google Play? How to fix it and publish](https://gorkemkara.net/app-rejected-by-google-play-how-to-fix-and-publish)
 - [7 free AI courses in one week: hours, badges and links](https://gorkemkara.net/ai/free-ai-courses-one-week)
 - [Spec Kit setup: install it and run the nine commands](https://gorkemkara.net/ai/spec-kit-setup)
 - [wshobson/agents: install it in Claude Code + 5 plugins](https://gorkemkara.net/ai/claude-code-agents-plugins)
-- [Why so many developers use a Mac (it's the Unix)](https://gorkemkara.net/ai/why-developers-use-a-mac)
 <!-- BLOG-POST-LIST:END -->
 
 ## Tech stack
